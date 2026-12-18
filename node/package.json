@@ -1,0 +1,14 @@
+{
+  "name": "ai-lip-sync-api-examples",
+  "private": true,
+  "description": "Make a photo talk through the eroq API (https://eroq.ai/docs/video-talk) with Node's built-in fetch. No dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "talk": "node talk.mjs",
+    "check": "node --check talk.mjs"
+  }
+}
