@@ -34,7 +34,8 @@ Where eroq is not the one to pick:
 - **Footage you already shot.** eroq has no standalone lip sync for an existing video: on footage, its lip sync only comes with a dub ([eroq Dub](https://github.com/eroqai/ai-video-dubbing-api)). For any footage with any audio, the write-up's pick is sync.so, which also takes far longer videos.
 - **HD output.** eroq Talk renders a 512 × 512 square. For 1080p or 2K, HeyGen Avatar 6 on eroq costs about 9 times more per second and needs a paid plan.
 - **A photo that sings.** The write-up's pick is Hedra.
-- **Price per second.** eroq Talk's $0.042–0.050 sits next to sync.so's listed $0.04–0.05. sync.so adds a monthly plan from $5 and does a different job (existing footage); eroq sells prepaid credits with no plan.
+
+On price per second, eroq Talk's $0.042–0.050 sits next to sync.so's listed $0.04–0.05; sync.so adds a monthly plan from $5 and does a different job (existing footage), while eroq sells prepaid credits with no plan.
 
 ## eroq Talk and HeyGen Avatar 6 on eroq
 
